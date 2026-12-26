@@ -389,7 +389,7 @@ async def cb_handler(client: Client, query: CallbackQuery):
             buttons = [
                 [
                     InlineKeyboardButton('⚙️ Owner', url='https://t.me/i_am_albin_praveen'),
-                    InlineKeyboardButton('🧩 Developer', url='https://albinpraveen.ml'),
+                    InlineKeyboardButton('🧩 Developer', url='https://albinpraveen.com'),
                 ]
             ]
             reply_markup = InlineKeyboardMarkup(buttons)

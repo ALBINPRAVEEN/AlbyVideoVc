@@ -115,7 +115,7 @@ async def start(client, message):
     buttons = [
         [
             InlineKeyboardButton('⚙️ Owner', url='https://t.me/i_am_albin_praveen'),
-            InlineKeyboardButton('🧩 Developer', url='https://albinpraveen.ml')
+            InlineKeyboardButton('🧩 Developer', url='https://albinpraveen.com')
         ],
         [
             InlineKeyboardButton('👨🏼‍🦯 Help', callback_data='help_main'),
@@ -173,7 +173,7 @@ async def show_help(client, message):
 async def repo_(client, message):
     buttons = [
         [
-            InlineKeyboardButton('🧩 Developer', url='https://albinpraveen.ml'),
+            InlineKeyboardButton('🧩 Developer', url='https://albinpraveen.com'),
             InlineKeyboardButton('⚙️ Owner', url='https://t.me/i_am_albin_praveen'),     
         ],
         [
